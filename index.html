@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>DownGrade.test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>DownGrade.test</h1>
+    <nav>
+      <button id="registerBtn">Регистрация</button>
+      <button id="loginBtn">Вход</button>
+    </nav>
+  </header>
+
+  <main>
+    <div id="chatContainer" class="hidden">
+      <div id="friendsList">
+        <h2>Друзья</h2>
+        <ul id="friends"></ul>
+        <input type="text" id="friendInput" placeholder="Добавить друга">
+        <button id="addFriendBtn">Добавить</button>
+      </div>
+      <div id="chatBox">
+        <div id="messages"></div>
+        <input type="text" id="messageInput" placeholder="Написать сообщение">
+        <button id="sendBtn">Отправить</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
